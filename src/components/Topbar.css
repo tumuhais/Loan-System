@@ -1,0 +1,132 @@
+/* Topbar Container */
+.topbar {
+  margin-left: 260px; /* Aligns perfectly with your sidebar width */
+  height: 70px;
+  background-color: #1e293b; /* Dark panel slate blue */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 32px;
+  border-bottom: 1px solid #334155;
+  position: sticky;
+  top: 0;
+  z-index: 90; /* Right underneath sidebar layering */
+  box-sizing: border-box;
+}
+
+/* Left Section - Search Bar */
+.topbar-left {
+  flex: 1;
+  max-width: 400px;
+}
+
+.search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-icon {
+  position: absolute;
+  left: 14px;
+  color: #64748b;
+  font-size: 16px;
+  pointer-events: none;
+}
+
+.search-box input {
+  width: 100%;
+  background-color: #0f172a; /* Dark background input field */
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 10px 14px 10px 40px;
+  color: #ffffff;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.search-box input::placeholder {
+  color: #64748b;
+}
+
+.search-box input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+/* Right Section - Controls & Profile */
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Utility Circle Action Buttons */
+.icon-btn {
+  background: none;
+  border: none;
+  color: #94a3b8;
+  font-size: 18px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.icon-btn:hover {
+  background-color: #243249;
+  color: #ffffff;
+}
+
+/* Notification Indicator Badge */
+.icon-btn.notification .badge {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  background-color: #ef4444; /* Alert red */
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  min-width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #1e293b; /* Outlines badge against button background */
+  padding: 0 2px;
+}
+
+/* Admin Profile Badge Wrapper */
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-left: 16px;
+  border-left: 1px solid #334155;
+}
+
+.profile-icon {
+  font-size: 32px;
+  color: #94a3b8;
+}
+
+.profile-info h4 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.profile-info p {
+  margin: 2px 0 0 0;
+  font-size: 12px;
+  color: #3b82f6; /* Blue tag color for role identification */
+  font-weight: 500;
+}
